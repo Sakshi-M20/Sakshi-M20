@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 I am a Electronic Engineer passionate about learning new skills in my day to day life
 
 
